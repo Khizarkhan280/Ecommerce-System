@@ -1,0 +1,91 @@
+# Executables
+*.exe
+*.out
+*.app
+
+# Object files
+*.o
+*.obj
+*.gch
+
+# Data files (user-generated content)
+Data/
+*.txt
+!README.txt
+
+# Build directories
+build/
+bin/
+obj/
+Debug/
+Release/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.sln
+*.vcxproj
+*.vcxproj.filters
+
+# Code::Blocks
+*.depend
+*.cbp
+
+# Qt Creator
+*.pro.user
+*.pro.*
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+
+# Logs
+*.log
+*.tmp
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Railway files
+.railway/
+
+# Environment files
+.env
+.env.local
+
+# Temporary files
+temp/
+tmp/
+*.temp
+
+# Archive files
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+# Node modules (if any)
+node_modules/
+package-lock.json
+
+# Python cache
+__pycache__/
+*.py[cod]
